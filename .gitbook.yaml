@@ -1,0 +1,5 @@
+root: ./
+
+structure:
+  readme: 00-introduction.md
+  summary: SUMMARY.md
